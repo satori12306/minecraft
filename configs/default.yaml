@@ -1,0 +1,13 @@
+project:
+  name: minecraft-agent-skeleton
+  stage: phase-one
+
+runtime:
+  log_level: INFO
+  device: placeholder
+
+paths:
+  data_root: data
+  docs_root: docs
+  examples_root: examples
+

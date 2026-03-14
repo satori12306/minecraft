@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minecraft-agent-skeleton"
+version = "0.1.0"
+description = "Phase-one skeleton for a modular Minecraft agent project."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[project.scripts]
+minecraft-agent = "src.common.cli:main"
+minecraft-tools = "src.tools.cli:main"
+

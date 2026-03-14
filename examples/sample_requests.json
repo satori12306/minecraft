@@ -1,0 +1,11 @@
+[
+  {
+    "request_id": "sample-001",
+    "text_command": "find a tree",
+    "image_path": "data/samples/frame_001.png",
+    "metadata": {
+      "source": "example"
+    }
+  }
+]
+

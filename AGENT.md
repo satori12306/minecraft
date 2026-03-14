@@ -1,4 +1,4 @@
-# AGENTS.md
+# AGENT.md
 
 ## 项目目标
 本仓库用于构建一个面向 Minecraft Agent 的原型项目框架。

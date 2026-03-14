@@ -1,0 +1,6 @@
+vision:
+  backend: placeholder
+  dataset_name: placeholder
+  model_name: placeholder
+  checkpoint_path: null
+
